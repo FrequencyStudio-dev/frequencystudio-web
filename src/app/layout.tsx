@@ -17,6 +17,7 @@ import { Nav } from "@/components/layout/Nav";
 import { Footer } from "@/components/layout/Footer";
 import { DawScreen } from "@/animations/daw-screen/DawScreen";
 import { RecordedReveal } from "@/animations/recorded-media/RecordedReveal";
+import { Analytics } from "@vercel/analytics/next"
 
 export const metadata: Metadata = {
   title: "Studio — Diseño y Desarrollo para Proyectos Creativos",
@@ -42,6 +43,7 @@ export default function RootLayout({
         <RecordedReveal />
         <Nav />
         {children}
+        <Analytics />
         <Footer />
       </body>
     </html>
