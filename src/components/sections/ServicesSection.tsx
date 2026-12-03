@@ -1,24 +1,19 @@
 import { AnimateOnScroll, ConsultButton } from "@/components/ui";
 import { SignalDivider } from "@/animations/signal-dividers/SignalDivider";
-import {
-  WAVE_HEIGHT,
-  WAVE_WIDTH,
-  generatePeaks,
-  peaksToPath,
-} from "@/animations/shared/waveform-data";
 import type { ExtraService } from "@/types";
 
 type ServiceBase = {
   title: string;
   description: string;
+  image: string;
   tags: string[];
   includes: string[];
   price: string;
 };
 
 type Service =
-  | (ServiceBase & { kind: "web"; image: string; url: string | null })
-  | (ServiceBase & { kind: "content"; waveSeed: number });
+  | (ServiceBase & { kind: "web"; url: string | null })
+  | (ServiceBase & { kind: "content" });
 
 const services: Service[] = [
   {
@@ -61,9 +56,8 @@ const services: Service[] = [
     title: "Sitio web completo para artistas",
     description:
       "Una web multipágina para artistas y bandas con actividad regular, lanzamientos y fechas, que necesitan una presencia más completa y profesional.",
-    // TODO: reemplazar por captura de la demo multipágina cuando esté lista
-    image: "/demos/artist-demo-landing.png",
-    url: null,
+    image: "/projects/el-asilo-de-la-bestia.png",
+    url: "https://elasilodelabestia.com/",
     tags: ["Artistas", "Bandas", "Multipágina"],
     includes: [
       "Inicio, biografía y discografía",
@@ -79,7 +73,7 @@ const services: Service[] = [
     title: "Planificación de contenido",
     description:
       "Un plan claro para saber qué publicar, cuándo y con qué objetivo, pensado para sostener la actividad de tu proyecto y acompañar tus lanzamientos.",
-    waveSeed: 11,
+    image: "/demos/content-planification.jpg",
     tags: ["Redes sociales", "Estrategia", "Lanzamientos"],
     includes: [
       "Diagnóstico de tus redes y contenido actual",
@@ -95,7 +89,7 @@ const services: Service[] = [
     title: "Postproducción de contenido audiovisual",
     description:
       "Editamos tu material en reels y shorts listos para publicar, con buen sonido y en el formato que pide cada plataforma.",
-    waveSeed: 43,
+    image: "/demos/post-production.jpg",
     tags: ["Reels", "Shorts", "Edición"],
     includes: [
       "Edición de reels y shorts",
@@ -169,29 +163,21 @@ function BrowserMockup({
   );
 }
 
-// Placeholder for services without a web demo, until there are real images
-function ContentVisual({
+function PhotoFrame({
+  image,
   title,
-  waveSeed,
 }: {
+  image: string;
   title: string;
-  waveSeed: number;
 }) {
   return (
     <div data-rec-reveal className="overflow-hidden border border-border bg-surface">
-      <div className="flex aspect-[16/10] flex-col justify-between p-6 lg:p-10">
-        <span className="font-mono text-[9px] uppercase tracking-widest text-ink-dim">
-          {title}
-        </span>
-
-        <svg
-          viewBox={`0 0 ${WAVE_WIDTH} ${WAVE_HEIGHT}`}
-          preserveAspectRatio="none"
-          aria-hidden="true"
-          className="h-2/3 w-full fill-violet/70"
-        >
-          <path d={peaksToPath(generatePeaks("vocal", waveSeed))} />
-        </svg>
+      <div className="aspect-[16/10] overflow-hidden bg-base">
+        <img
+          src={image}
+          alt={title}
+          className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-[1.02]"
+        />
       </div>
     </div>
   );
@@ -216,7 +202,7 @@ function ServiceCard({
           {service.kind === "web" ? (
             <BrowserMockup image={service.image} title={service.title} />
           ) : (
-            <ContentVisual title={service.title} waveSeed={service.waveSeed} />
+            <PhotoFrame image={service.image} title={service.title} />
           )}
         </div>
 
