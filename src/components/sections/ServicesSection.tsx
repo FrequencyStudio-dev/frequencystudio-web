@@ -23,24 +23,6 @@ type Service =
 const services: Service[] = [
   {
     kind: "web",
-    title: "Landing para artistas musicales y bandas",
-    description:
-      "Una landing pensada para músicos y bandas que necesitan presentar su proyecto, destacar un lanzamiento y centralizar su información en un solo lugar.",
-    image: "/demos/artist-demo-landing-2.png",
-    url: "https://musicianartistdemo.vercel.app/",
-    tags: ["Artistas", "Bandas", "Lanzamientos"],
-    includes: [
-      "Presentación del artista o banda",
-      "Lanzamiento destacado",
-      "Música y enlaces de escucha",
-      "Fechas y presentaciones",
-      "Contacto y redes sociales",
-      "Diseño personalizado y adaptado a la identidad del proyecto",
-    ],
-    price: "Desde USD 320",
-  },
-  {
-    kind: "web",
     title: "Portfolio de proyectos visuales",
     description:
       "Un espacio visual para presentar tus mejores trabajos, destacar tu estilo y mostrar tus proyectos de forma cuidada y profesional",
@@ -55,6 +37,24 @@ const services: Service[] = [
       "Diseño personalizado y adaptado a la identidad del proyecto",
     ],
     price: "Desde USD 320",
+  },
+  {
+    kind: "web",
+    title: "Landing para artistas musicales y bandas",
+    description:
+      "Una landing pensada para músicos y bandas que necesitan presentar su proyecto, destacar un lanzamiento y centralizar su información en un solo lugar.",
+    image: "/demos/artist-demo-landing-2.png",
+    url: "https://musicianartistdemo.vercel.app/",
+    tags: ["Artistas", "Bandas", "Lanzamientos"],
+    includes: [
+      "Presentación del artista o banda",
+      "Lanzamiento destacado",
+      "Música y enlaces de escucha",
+      "Fechas y presentaciones",
+      "Contacto y redes sociales",
+      "Diseño personalizado y adaptado a la identidad del proyecto",
+    ],
+    price: "Desde USD 500",
   },
   {
     kind: "web",
@@ -263,6 +263,16 @@ function ServiceCard({
                   <span>{item}</span>
                 </li>
               ))}
+
+              {service.tags.includes("Artistas") && (
+                <li className="flex items-start gap-3 border-t border-dashed border-border pt-3 text-body-sm text-ink">
+                  <span className="mt-[7px] h-1.5 w-1.5 shrink-0 border border-violet" />
+                  <span>
+                    Mas lo que tu proyecto necesite: sumamos secciones y
+                    funciones personalizadas
+                  </span>
+                </li>
+              )}
             </ul>
           </div>
 
