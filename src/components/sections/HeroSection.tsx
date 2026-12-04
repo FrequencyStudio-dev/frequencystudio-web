@@ -26,8 +26,7 @@ export function HeroSection() {
         {/* Subheadline + scroll cue */}
         <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-8">
           <p className="text-ink-muted text-body-lg max-w-xl leading-relaxed">
-            Creamos experiencias web, desarrollamos herramientas digitales y trabajamos 
-            en la estrategia y producción de contenido para tu proyecto.
+            Construimos la presencia digital de tu proyecto, fiel a tu identidad y pensada para crecer.
           </p>
 
           <div className="flex items-center gap-6">
