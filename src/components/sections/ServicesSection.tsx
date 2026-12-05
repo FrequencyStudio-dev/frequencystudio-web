@@ -31,7 +31,7 @@ const services: Service[] = [
       "Contacto y redes sociales",
       "Diseño personalizado y adaptado a la identidad del proyecto",
     ],
-    price: "Desde USD 320",
+    price: "Desde USD 350",
   },
   {
     kind: "web",
@@ -49,7 +49,7 @@ const services: Service[] = [
       "Contacto y redes sociales",
       "Diseño personalizado y adaptado a la identidad del proyecto",
     ],
-    price: "Desde USD 500",
+    price: "Desde USD 350",
   },
   {
     kind: "web",
@@ -66,7 +66,7 @@ const services: Service[] = [
       "Integración con plataformas de música",
       "Diseño personalizado y adaptado a la identidad del proyecto",
     ],
-    price: "Desde USD 600",
+    price: "Desde USD 550",
   },
   {
     kind: "content",
@@ -111,7 +111,7 @@ const moreServices: ExtraService[] = [
     title: "Sellos, colectivos y productoras",
     description:
       "Una estructura para varios artistas o proyectos, con roster, lanzamientos y novedades.",
-    price: "Desde USD 1.800",
+    price: "",
   },
   {
     title: "Festivales y ciclos",
@@ -367,7 +367,7 @@ export function ServicesSection() {
             <div className="mb-12 grid grid-cols-1 gap-6 lg:grid-cols-12">
               <div className="lg:col-span-5">
                 <h3 className="font-display text-display-md leading-tight text-ink">
-                  Más proyectos creativos
+                  Más proyectos
                 </h3>
               </div>
               <div className="flex items-end lg:col-span-6 lg:col-start-7">
