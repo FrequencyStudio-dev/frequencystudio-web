@@ -7,10 +7,18 @@ export interface Project {
   image: string;
 }
 
-export interface Service {
+interface ServiceBase {
   title: string;
   description: string;
+  image: string;
+  tags: string[];
+  includes: string[];
+  price: string;
 }
+
+export type Service =
+  | (ServiceBase & { kind: "web"; url: string | null })
+  | (ServiceBase & { kind: "content" });
 
 export interface Tool {
   title: string;
