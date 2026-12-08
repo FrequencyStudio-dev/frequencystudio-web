@@ -10,7 +10,7 @@ export function HeroSection() {
         {/* Headline + recording track (right of it on desktop, below on mobile) */}
         <div className="relative">
           <h1 className="font-display text-display-2xl text-ink leading-[0.93] tracking-[-0.03em] max-w-5xl mb-8 lg:mb-10">
-            Desarrollo web{" "}
+            Estudio digital{" "}
             <br className="hidden lg:block" />
             para{" "}
             <span className="text-violet">artistas</span>
@@ -26,7 +26,7 @@ export function HeroSection() {
         {/* Subheadline + scroll cue */}
         <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-8">
           <p className="text-ink-muted text-body-lg max-w-xl leading-relaxed">
-            Llevamos tu proyecto artístico al siguiente nivel con un sitio web a medida, adaptado a tu identidad y necesidades.
+            Construimos la presencia digital de tu proyecto, fiel a tu identidad y pensada para crecer.
           </p>
 
           <div className="flex items-center gap-6">

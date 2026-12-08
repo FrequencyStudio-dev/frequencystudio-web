@@ -15,7 +15,7 @@ export const services = [
       "Contacto y redes sociales",
       "Diseño personalizado y adaptado a la identidad del proyecto",
     ],
-    price: "Desde USD 320",
+    price: "Desde USD 350",
   },
   {
     kind: "web",
@@ -33,7 +33,7 @@ export const services = [
       "Contacto y redes sociales",
       "Diseño personalizado y adaptado a la identidad del proyecto",
     ],
-    price: "Desde USD 500",
+    price: "Desde USD 350",
   },
   {
     kind: "web",
@@ -50,7 +50,7 @@ export const services = [
       "Integración con plataformas de música",
       "Diseño personalizado y adaptado a la identidad del proyecto",
     ],
-    price: "Desde USD 600",
+    price: "Desde USD 550",
   },
   {
     kind: "content",
@@ -96,7 +96,7 @@ export const moreServices = [
     title: "Sellos, colectivos y productoras",
     description:
       "Una estructura para varios artistas o proyectos, con roster, lanzamientos y novedades.",
-    price: "Desde USD 1.800",
+    price: "",
   },
   {
     title: "Festivales y ciclos",

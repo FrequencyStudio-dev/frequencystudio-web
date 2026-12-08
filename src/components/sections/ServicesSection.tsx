@@ -245,7 +245,7 @@ export function ServicesSection() {
             <div className="mb-12 grid grid-cols-1 gap-6 lg:grid-cols-12">
               <div className="lg:col-span-5">
                 <h3 className="font-display text-display-md leading-tight text-ink">
-                  Más proyectos creativos
+                  Más proyectos
                 </h3>
               </div>
               <div className="flex items-end lg:col-span-6 lg:col-start-7">
